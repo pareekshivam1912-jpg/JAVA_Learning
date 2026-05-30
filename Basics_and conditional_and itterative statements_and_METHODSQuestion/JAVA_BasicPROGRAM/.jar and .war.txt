@@ -1,0 +1,19 @@
+.jar and .war 
+
+
+jar files me external libraries eg JDBC 
+
+javaX me advance java ki libraries hoti hai hai 
+
+JVM+EL=JRE
+
+
+java me rule hota hai usme agar aapne public class likha hai toh hi aap file ka naam use kar sakte ho vase nhi kar sakte agar humne file ka naam kuch aur class naam kuch aur hoga toh vo terminal pe error shoe kare ga 
+
+
+do .class file form hogi but run vhai.class file hogi jisme main function hoga 
+
+
+identifier vo hota hai jisme hum kisi chize ko identfiyy kare for example: int a,variable name 
+rules for identifier:-
+1 allowed character you can use in java 
